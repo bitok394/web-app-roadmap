@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Brian Bitok">
+    <meta name="description" content="Front-end Web Development">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Front-End Web Development</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="header__h1">Frontend Web Development!</h1>
+            <nav class="header__nav">
+                <ul class="header__ul">
+                    <li><a href="/">Home</a> </li>
+                    <li><a href="backend.html">Back-End</a> </li>
+                    <li><a href="fullstack.html">Full-Stack </a> </li>
+                </ul>
+            </nav>
+
+    </header>
+
+    <main class="main">
+        <article class="main__article">
+
+            <article class="main__article-bs">
+                <h2 class="main__article-h2">Phase One - Months 1-3</h2>
+                <p>Frontend web development <b><i>focuses on creating the user-facing, graphical interface of websites and applications using HTML, CSS, and JavaScript.</i></b> </p>
+                <ul class="main__article-ul">
+                    <li><a href="#html">HTML</a></li>
+                    <li><a href="#css">CSS</a></li>
+                    <li><a href="#javascript">JavaScript</a></li>
+                </ul>
+                
+                <section id="html" class="main__article-bs-section">
+                    <h2 class="main__article-bs-section-h2">HTML</h2>
+
+                    <p class="main__article-bs-section-p">
+                        <a href="https://www.w3schools.com/html/">HTML (HyperText Markup Language)</a> is <b><i>the standard markup language
+                        used to create, structure, and define the content of web pages. It utilizes tags and elements--such as
+                        &lt;h2&gt; for headings, &lt;p&gt; for paragraphs, and &lt;a&gt; for links-- to annotate text,images,and other
+                        content for web browser display. HTML serves as the essential, foundational skeleton of all websites.</i></b>
+                    </p>
+
+                    <h4 class="main__article-bs-section-h4">Key Aspects of HTML:</h4>
+
+                    <ul class="main__article-bs-section-ul">
+                        <li>
+                            <b>Definition:</b> Stands for HyperText Markup Language.
+                        </li>
+                        <li>
+                            <b>Function:</b> Structures web content by defining elements like headings, paragraphs, and lists.
+                        </li>
+                        <li>
+                            <b>Structure:</b> Uses tags in angle brackets (e.g., <code>&lt;html&gt;, &lt;body&gt;</code>) to label content.
+                        </li>
+                        <li>
+                            <b>Components:</b> Consists of a head (metadata) and a body (visible content).
+                        </li>
+                        <li>
+                            <b>Latest Version:</b> HTML5
+                        </li>
+                    </ul>
+
+                    <h5 class="main__article-bs-section-h5">Basic Html Document Structure:</h5>
+                    <pre><code>
+            <h4>html</h4>
+                        &lt;!DOCTYPE html&gt;
+                        &lt;html&gt;
+                        &lt;head&gt;
+                            &lt;title&gt;Page Title&lt;/title&gt;
+                        &lt;/head&gt;
+                        &lt;body&gt;
+                            &lt;h1&gt;This is a Heading&lt;/h1&gt;
+                            &lt;p&gt;This is a paragraph.&lt;/p&gt;
+                        &lt;/body&gt;
+                        &lt;/html&gt;
+                    </code></pre>
+
+                    <p class="main__article-bs-section-p">HTML is not a programming language, but rather a markup language that dictates how content is arranged on a page. </p>
+
+                </section>
+
+                <section id="css" class="main__article-bs-section">
+
+                    <h2 class="main__article-bs-section-h2">CSS</h2>
+                    <p class="main__article-bs-section-p"><strong>Cascading Style Sheets </strong>(CSS) is a stylesheet language used to describe the presentantion of a document written in amarkup language such as HTML or XML. It is a cornerstone technology of the World Wide Web, alongside HTML and Javascript, used to style, lay out, and design web pages.</p>
+
+                    <h3 class="main__article-bs-section-h3">Key Concepts and Features</h3>
+                    <ul class="main__article-bs-section-ul">
+                        <li>
+                            <b>Purpose:</b> CSS controls the visual appearance of websites, including colors, fonts, spacing, positioning, and animations.
+                        </li>
+                        <li>
+                            <b>Separation of Content and Presentation:</b> CSS allows designers and developers to separate the structure of a document (HTML) from its presentation(CSS), making websites easier to maintain, update, and read.
+                        </li>
+                        <li>
+                            <b>&ldquo;Cascading&rdquo;:</b> The name &ldquo;cascading&rdquo; refers to the way browsers apply styles based on priority, with rules like inline taking precedence over external ones.
+                        </li>
+                        <li>
+                            <b>Responsive Design:</b> CSS features like media queries enable websites to adapt to different screen sizes and devices.
+                        </li>
+                    </ul>
+
+                    <h4 class="main__article-bs-section-h4">CSS Syntax</h4>
+
+                    <p>CSS is a rule-based language comprising selectors and declaration blocks.</p>
+
+                    <ul class="main__article-bs-section-ul">
+                        <li>
+                            <b>Selector:</b> Targets the HTML element you want to style (e.g., <code>h1, .class-name, &amp;id</code>).
+                        </li>
+                        <li>
+                            <b>Declaration Block:</b> Contains one or more declarations surrounded by curly braces {}.
+                        </li>
+                        <li>
+                            <b>Property and Value:</b> A declaration defines a property (e.g., <code>color</code>) and a value (e.g., <code>red</code>), separated by a colon.
+                        </li>
+                    </ul>
+
+                    <pre><code>
+                        Example: h1 { color: blue; font-size: 12px; }
+                    </code></pre>
+
+                    <h4 class="main__article-bs-section-h4">Methods to Apply CSS</h4>
+                    <ol class="main__article-bs-section-ol">
+                        <li>
+                            <b>External CSS:</b> Styles are defined in a separate <code>.css</code> file and linked to the HTML via the <code>&lt;link&gt;</code> tag. This is the preferred method for managing styles across multiple pages.
+                        </li>
+                        <li>
+                            <b>Internal CSS:</b> Styles are defined within a <code>&lt;style&gt;</code> element inside the <code>&lt;head&gt;</code> sectionof an HTML document.
+                        </li>
+                        <li>
+                            <b>Inline CSS:</b> Styles are applied directly to an HTML element using the <code>style</code> attribute.
+                        </li>
+                    </ol>
+
+                    <h4 >Core Benefits</h4>
+
+                    <ul>
+                        <li>
+                            <b>Consistency:</b> A single stylesheet can control the look of an entire website.
+                        </li>
+                        <li>
+                            <b>Faster Load Times:</b> Cached CSS files reduce badwidth consumption.
+                        </li>
+                        <li>
+                            <b>Accessibility:</b> Proper use of CSS improves the accessibility of web content.
+                        </li>
+                    </ul>
+
+                </section>
+
+                <section id="javascript" class="main__article-bs-section">
+
+                    <h2 class="main__article-bs-section-h2">JavaScript</h2>
+
+                    <p class="main__article-bs-section-p">
+                        JavaScript (JS) is <b><i>a dynamic, multi-paradigm programming language and a core technology of the World Wide Web, used to create interactive and dynamic web experiences.</i></b> It operates alongside HTML (structure) and CSS (style) to define how web pages behave and respond to user actions.
+                    </p>
+
+                    <h3 class="main__article-bs-section-h3">Key Characteristics </h3>
+
+                    <ul class="main__article-bs-section-ul">
+                        <li>
+                            <b>Interpreted &amp; Just-in-Time Compiled:</b> JavaScript code is typically interpreted by a browser's built-in engine at runtime, although most modern engines use just-in-time (JIT) compilation for better performance.
+                        </li>
+                        <li>
+                            <b>Client-Side &amp; Server-Side:</b> While historically a client-side language (running in the browser), the introduction of runtime environments like <a href="https://nodejs.org/en">Node.js</a> allows LavaScript to be used for server-side programming, enabling developers to build full-stack applications with a single language.
+                        </li>
+                        <li>
+                            <b>Multi-Paradigm:</b> JavaScript supports various programming styles, including object-oriented (using prototypes and classes), functional, and imperative programming.
+                        </li>
+                        <li>
+                            <b>Dynamic Typing:</b> It is a weakly and dynamically typed language, meaning variables can hold any data type at runtime, offering flexibility but requiring careful coding to avoid type errors.
+                        </li>
+                        <li>
+                            <b>Standards:</b> The language is standardized under the official nam <b>ECMAScript</b> (ECMA-262 specification).
+                        </li>
+                    </ul>
+
+                    <h3 class="main__article-bs-section-h3">Primary Uses</h3>
+
+                    <p class="main__article-bs-section-p">JavaScript's versatility makes if useful for a wide range of applications:</p>
+
+                    <ul>
+                        <li>
+                            <b>Web Development:</b> Making web pages interactive with features like form validation, animations, dropdown menus, and dynamic content updates.
+                        </li>
+                        <li>
+                            <b>Mobile App Development:</b> Building cross-platform mobile apps for iOS and Android using frameworks like React Native.
+                        </li>
+                        <li>
+                            <b>Game Development:</b> Creating browser-based games using libraries such as phaser.js
+                        </li>
+                        <li>
+                            <b>Server-Side Application:</b> Building scalable network applications, APIs, and backend systems with Node.js.
+                        </li>
+                        <li>
+                            <b>IoT(Internet of Things):</b> Used to control various devices and sensors in IoT projects.
+                        </li>
+                    </ul>
+
+                    <h3 class="main__article-bs-section-h3">Learning Resources</h3>
+
+                    <ul class="main__article-bs-section-ul">
+                        <li>
+                            <b>MDN Web Docs:</b> The <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide">Mozilla Developer Network JavaScript Guide</a> provides comprehensive documantation and tutorials.
+                        </li>
+                        <li>
+                            <b>W3Schools:</b>Offers begginer-friendly tutorials and examples on their <a href="https://www.w3schools.com/js/">JavaScript Tutorial</a> page.
+                        </li>
+                        <li>
+                            <b>Online Courses:</b> Platforms like Codecademy provide free and paid courses to learn the fundamentals.
+                        </li>
+                        <li>
+                            <b>YouTube Tutorials:</b> Many comprehensive video tutorials are available, such as the &ldquo;<a href="https://www.youtube.com/watch?v=lfmg-EJ8gm4">JavaScript tutorial for beginners.</a>&rdquo;
+                        </li>
+                    </ul>
+
+                </section>
+            </article>
+
+            <article class="main__article-ad">
+                <h3 class="main__article-ad-h3">Phase Two - Months 4 - 8</h3>
+                <p>Enhance your web development  capabilities by learning advanced javascript , <abbr title="Application Programming Interfaces">APIs</abbr> and Frameworks:-</p>
+                <p>Delve deep into javascript and learn:-</p>
+                <ul class="main__article-ad-ul">
+                    <li><a href="#modules">Modules</a></li>
+                    <li><a href="#arrow-functions">Arrow Functions</a></li>
+                    <li><a href="#destructure">Destructuring</a></li>
+                    <li><a href="#javascript-api">JavaScript APIs</a></li>
+                    <li><a href="#npm">NPM</a></li>
+                    <li><a href="#js-frameworks">JavaScript Frameworks</a></li>
+                </ul>
+
+                <section id="modules" class="main__article-ad-section">
+
+                    <h3 class="main__article-ad-section-h3">JavaScript Modules</h3>
+
+                    <p>
+                        JavaScript modules are <b><i>self contained files of code that allow developers to organize, reuse, and manage code efficiently by explicitly exporting functionality from one file and importing it into another.</i></b> This modern approach prevents &ldquo;namespace pollution&rdquo; of the global scope and improves maintainability and scalability of large applications.
+                    </p>
+
+                    <h4>Key Concepts: ES Modules (ESM)</h4>
+
+                    <p>
+                        ES Modules, introduced in ECMAScript 2016 (ES6), are the standard for modern JavaScript development in both browsers and Node.js.
+                    </p>
+
+                    <ul>
+                        <li>
+                            <b>Export:</b> The <code>export</code> keyword is used to make variables, functions, classes, or objects available to other modules. Modules can have multiple <b><i>named exports</i></b> or a single <b><i>default export.</i></b>
+
+                            <p>
+                
+                                <pre><code>
+                    javascript
+
+                                    // <i>mathUtils.js</i>
+                                    export const PI = 3.14159; // <i>Named export</i>
+                                    export function add(a, b) { // <i>Named export</i>
+                                        return a + b;
+                                    }
+                                    export default class Logger { // <i>Default export</i>
+                                        // <i>... class implementation</i>
+                                    }
+
+                                </code></pre>
+                            </p>
+
+                        </li>
+                        <li>
+                            <b>Import:</b> The <code>import</code> keyword is used to consume exported code from other modules.
+
+                            <p>
+                                <pre>
+                                <code>
+                    javascript
+
+                                    // <i>app.js</i>
+                                    import { PI, add } from &ldquo;./mathUtils.js&rdquo;; // <i>Import named exports</i>
+                                    import Logger from &ldquo;./mathUtils.js&rdquo;; // <i>Import default export</i>
+
+                                    console.log(PI):
+                                    console.log(add(2, 3));
+                                    const logger = new Logger();
+
+                                </code></pre>
+                            </p>
+                        </li>
+                        <li>
+                            <b>HTML Intergration:</b> In the browser, you must use the <code>type=&ldquo;module&rdquo;</code> attribute in the <code>&lt;script&gt;</code> tag to enable module features.
+
+                            <p>
+                                
+                                <pre><code>
+                    html
+
+                                    &lt;script type=&ldquo;module&rdquo; src=&ldquo;app.js&rdquo;&gt;&lt;/script&gt;
+                                </code></pre>
+                            </p>
+                        </li>
+                    </ul>
+
+                    <h4>Key Characteristics of Modules</h4>
+
+                    <ul>
+                        <li>
+                            <b>Module-level Scope:</b> Top-level variables and functions within a module are scoped locally to that module and do not pollute the global namespace.
+                        </li>
+                        <li>
+                            <b>Strict Mode by Default:</b> All module code automatically runs in the javascript's strict mode.
+                        </li>
+                        <li>
+                            <b>Single Evaluation:</b> A module is executed only once, even if imported multiple times. Subsequent imports use the cached, already-exported values.
+                        </li>
+                        <li>
+                            <b>Deferred Execution:</b> Module scripts are deferred by default, meaning they download in parallel with HTML parsing and run after the HTML document is fully ready.
+                        </li>
+                        <li>
+                            <b>CORS:</b> Cross-origin module scripts require CORS headers for security.
+                        </li>
+                    </ul>
+
+                    <h4>Other Module Systems</h4>
+
+                    <p>Before ES Modules became the standard, other systems were developed to manage code organization:</p>
+
+                    <ul>
+                        <li>
+                            <b>CommonJS (CJS):</b> Primarily used by <a href="https://nodejs.org/en">Node.js</a>, it uses <code>require()</code> for importing and <code>module.exports</code> for exporting.
+                        </li>
+                        <li>
+                            <b>Asynchronous Module Definition (AMD):</b> Used in the browser, it allows asynchronous loading of modules, with RequireJS being a popular implementation.
+                        </li>
+                        <li>
+                            <b>Universal Module Definition (UMD):</b> A pattern designed for compatibility with both AMD and CommonJS environments.
+                        </li>
+                    </ul>
+
+                    <p>Modern build tools like Webpack or Rollup are often used in production to bundle modules for performance optimization, such as minification and tree-shaking (dead code elimination).a</p>
+
+                </section>
+
+                <section id="arrow-functions" class="main__article-ad-section">
+
+                    <h3 class="main__article-ad-section-h3">Arrow Functions</h3>
+
+                    <p>
+                        JavaScript <b>arrow functions</b> <i>provide a concise syntax for writing function expressions</i> and widely used in modern frontend development due to their cleaner and unique handling of the <code>this</code> keyword.
+                    </p>
+
+                    <h4>Syntax and Usage</h4>
+
+                    <p>
+                        The basic syntax replaces the <code>function</code> keyword with fat arrow ( => ) after the parameters. Arrow functions are always expressions and must be assigned to a variable.
+                    </p>
+
+                    <ul>
+                        <li>
+                            <b>No parameters:</b> Use empty parentheses ().<br>
+                            <pre><code>
+
+                    javascript
+
+                                const sayHi = () => "Hello!";
+                            </code></pre>
+                        </li>
+                        <li>
+                            <b>Single parameter:</b> Parantheses around the parameter can be omitted.<br>
+                            <pre><code>
+                            
+                    javascript
+
+                                const double = n => n * 2;
+                            </code></pre>
+                        </li>
+                        <li>
+                            <b>Multiple parameters:</b> Parantheses are required.<br>
+                            <pre><code>
+                                                
+                    javascript
+
+                                const double = (a, b) => a * b;
+                            </code></pre>
+                        </li>
+                        <li>
+                            <b>Implicit return:</b> For a single expression body, the <code>return</code> keyword and curly braces <code>{}</code> can be omitted; the expression's result is automatically returned.<br>
+                            <pre><code>
+                                                
+                    javascript
+
+                                const sum = (a, b) => a + b;
+                            </code></pre>
+                        </li>
+                        <li>
+                            <b>Explicit return (block body):</b> For multiple statements or complex logic, use curly braces and an explicit <code>return</code> statement.<br>
+                            <pre><code>
+                                                
+                    javascript
+
+                                const calculate = (a, b) => {
+                                    const result = a + b;
+                                    return result;
+                                };
+                            </code></pre>
+                        </li>
+                    </ul>
+
+
+                    <h4>Key Differences and Best Practices</h4>
+
+                    <p>
+                        The main difference from regular functions lies in how they handle <code>this</code> and other features.
+                    </p>
+
+                    <table class="container">
+
+                        <thead>
+                            <tr>
+                                <th class="container__header" scope="col">Feature</th>
+                                <th class="container__header" scope="col">Arrow Function</th>
+                                <th class="container__header" scope="col">Regular Function</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th class="container__content">Syntax</th>
+                                <td class="container__content">Concise, uses <code>=></code></td>
+                                <td class="container__content">Uses <code>function</code> keyword</td>
+                            </tr>
+                            <tr>
+                                <th class="container__content"><code>this</code> binding</th>
+                                <td class="container__content">Lexically scoped (inherits <code>this</code> from the surrounding scope)</td>
+                                <td class="container__content">Binds its own <code>this</code> based on how it's called</td>
+                            </tr>
+                            <tr>
+                                <th class="container__content">arguments object</th>
+                                <td class="container__content">Does not have its own <code>arguments</code> object (use rest parameters <code>...args</code> instead)</td>
+                                <td class="container__content">Has its own <code>arguments</code> object</td>
+                            </tr>
+                            <tr>
+                                <th class="container__content">Constructors</th>
+                                <td class="container__content">Cannot be used with <code>new</code> (not constructible)</td>
+                                <td class="container__content">Can be used as a constructor</td>
+                            </tr>
+                            <tr>
+                                <th class="container__content last__header">Hoisting</th>
+                                <td class="container__content">Not hoisted (behaves like <code>const</code> or <code>let</code> variables)</td>
+                                <td class="container__content last">Function declarations are hoisted</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h5>When to use arrow funnctions</h5>
+
+                    <ul>
+                        <li>
+                            <b>Callbacks:</b> They are ideal for array methods like <code>.map(),</code> <code>.filter(),</code> and <code>.reduce(),</code> and event handlers or asynchronous code  (promises, <code>setTimeout </code>).
+                        </li>
+                        <li>
+                            <b>Concise code:</b> Useful for short, one-line functions that benefit from implicit return and brevity.
+                        </li>
+                        <li>
+                            <b>Lexical <code>this</code>:</b> In frameworks like React, they help maintain the correct <code>this</code> context within class components or nested functions, avoiding manual binding.
+                        </li>
+                    </ul>
+
+                    <h5>When to avoid them</h5>
+
+                    <ul>
+                        <li>
+                            <b>Object methods:</b> Avoid using them as top-level object methods that need to access the object's properties via <code>this</code> , as <code>this</code> will refer to the global scope.
+                        </li>
+                        <li>
+                            <b>Constructors:</b> They cannot be used with the <code>new</code> keyword.
+                        </li>
+                        <li>
+                            <b>Functions that need arguments :</b> If you need the special <code>arguments</code> object, use a regular function.
+                        </li>
+                    </ul>
+                    
+                </section>
+
+                <section id="destructure" class="main__article-ad-section">
+
+                    <h3 class="main__article-ad-section-h3">Destructuring</h3>
+
+                    <p>
+                        Destructuring is a powerful syntax introduced in <b>ES6</b> (ECMAScript 2015) that <b><i>allows you to &ldquo;unpack&rdquo; values from arrays or properties from objects into distinct variables.</i></b> <br> It provides a more concise and readble alternative to traditional property access.
+                    </p>
+
+                    <h4 class="main__article-ad-section-h4">1.Array Destructuring </h4>
+
+                    <p>Unpack elements from an array based on their numerical <b>index position</b>.</p>
+
+                    <ul>
+                        <li>
+                            <b>Basic Assignment:</b> Assign the first and second elements directly.<br> 
+                            javascript
+                            <pre><code>
+
+                                const fruits = [&ldquo;Apple&rdquo;, &ldquo;Banana&rdquo;, &ldquo;Cherry&rdquo; ];
+                                const [first, second] = fruits; // <i>first = "Apple", second = "Banana"</i>
+
+                            </code></pre>
+                        </li>
+                        <li>
+                            <b>Skipping Elements:</b> Use commas to skip unwanted items.<br>
+                            javascript
+                            <pre><code>
+
+                                const [first, ,third] = fruits; // <i>first = "Apple", third = "Cherry"</i>
+
+                            </code></pre>
+                        </li>
+                        <li>
+                            <b>Rest Pattern:</b> Collect all remaining elements into a new array using <code>...</code>.<br>
+                            javascript
+                            <pre><code>
+
+                                const [head, ...tail] = [1, 2, 3, 4] // <i>tail = [2, 3, 4]</i>
+
+                            </code></pre>
+                        </li>
+                    </ul>
+
+                    <h4 class="main__article-section-h4">2.Object Destructuring</h4>
+
+                    <p>Extract properties from an object based on their <b>Key names</b>.</p>
+
+                    <ul>
+                        <li>
+                            <b>Basic Assignment:</b> The variable name must match the object key by default.<br> javascript
+                            <pre><code>
+                                const user = { name: "Alice", age: 25};
+                                const { name, age } = user;
+                            </code></pre>
+                        </li>
+                        <li>
+                            <b>Renaming(Aliases):</b> Assign a property to a variable with a different name using the <code>:</code> syntax.<br>
+                            javascript
+                            <pre><code>
+                                const { name: userName } = user; // <i>userName = "Alice"</i>
+                            </code></pre>
+                        </li>
+                        <li>
+                            <b>Nested Destructuring:</b> Extract values from objects nested within other objects.<br>
+                            javascript
+                            <pre><code>
+
+                                const person = { info: { city: "Nairobi" } };
+                                const { info: { city } } = person;  // <i>city = "Nairobi"</i>
+
+                            </code></pre>
+                        </li>
+                    </ul>
+
+                    <h4 class="main__article-ad-section-h4">Key Features &amp; Best Practices</h4>
+
+                    <ul>
+                        <li>
+                            <b>Default Values:</b> Provides a fallback if a property is <code>undefined</code>.<br> 
+                            javascript
+
+                            <pre><code>
+
+                                const { theme = "dark" } = settings;
+
+                            </code></pre>
+
+                        </li>
+                        <li>
+                            <b>Function Parameters:</b> Destructure objects or arrays directly in the function signature for cleaner code.<br>
+                            <pre><code>
+                                javascript
+
+                                function greet ({ name }) { console.log('Hello ${name'});}
+
+                            </code></pre>
+                        </li>
+                        <li>
+                            <b>Swapping Variables:</b> Swap two variables in one line without a temporary third variable.<br>
+
+                            <pre><code>
+                                javascript
+
+                                [a, b] = [b, a];
+                            </code></pre>
+                        </li>
+                        <li>
+                            <b>Assignment without Declaration:</b> If you destructure into existing variables (no <code>let</code> or <code>const</code>), you must wrap the entire expression in <b>parentheses</b> to avoid syntax errors.<br>
+
+                            <pre><code>
+                                javascript
+
+                                ({ name, age }) user
+
+                            </code></pre>
+                        </li>
+                    </ul>
+
+                </section>
+
+                <section id="javascript-api" class="main__article-ad-section">
+
+                    <h3 class="main__article-ad-section-h3"> Front-End JavaScript APIs</h3>
+
+                    <p>Front-end JavaScript APIs encompass both <b><i>built-in browser APIs that provide access to device and browser functionality, and the methods used to consume external APIs (like REST APIs) to communicate with servers</i></b></p>
+
+                    <h4>Interacting with External APIs</h4>
+
+                    <p>Frontend applications commonly use APIs as a communication channel to fetch, send, or update data with a backend server</p>
+
+                    <ul>
+                            <li>
+                                <b><code>fetch()</code> API:</b> The modern, built-in JavaScript interface for making network requests. It uses Promises to handle asynchronous operations.
+                                <code>
+                                    <pre>
+                        javascript
+
+                                        fetch('https://api.example.com/data')
+                                            .then(response => response.json())
+                                            .then(data => console.log(data))
+                                            .catch(error => console.log('Error:', error));
+                                    </pre>
+                                </code>
+                            </li>
+                            <li>
+                                <code>XMLHttpRequest</code> <b>(XHR):</b> The older method for asynchronous requests, largely superseded by the <code>fetch() </code>API.
+                            </li>
+                            <li>
+                                <b>Libraries:</b> External libraries like Axios simplify API calls with a more user-friendly interface and automatic JSON handling.
+                            </li>
+                    </ul>
+
+                    <h4>Key Browser APIs</h4>
+
+                    <p>Modern browsers offer a rich set of native JavaScript APIs that enables powerful functionality, often without needing third-party libraries.</p>
+
+                    <h5>core Functionality</h5>
+
+                    <ul>
+                            <li>
+                                <b>Document Object Model (DOM):</b> The fundamental API for interacting with the structure and content of a web page.
+                            </li>
+                            <li>
+                                <b><code>Window</code> and <code>Navigator</code> APIs:</b> Provide information about the browser window and the user's device/agent.
+                            </li>
+                            <li>
+                                <b><code>localStorage / sessionStorage</code>:</b> For client-side storage of simple key-value data.
+                            </li>
+                            <li>
+                                <b>IndexedDB API:</b> A low-level API for storing significant amounts of structured data client-side.
+                            </li>
+                    </ul>
+
+                    <h4>Advanced & Emerging APIs</h4>
+
+                    <ul>
+                            <li>
+                                <b>View Transitions API:</b> Creates smooth, hardware-accelerated animations between page states for an app-like feel.
+                            </li>
+                            <li>
+                                <b>File System Access API:</b> Enables web apps to securely read, write, and edit local files with user permission.
+                            </li>
+                            <li>
+                                <b>Clipboard Async API:</b> Provides a modern, secure way to manage copy-paste operations for text and images.
+                            </li>
+                            <li>
+                                <b>Web Speech API:</b> Integrates speech recognition and synthesis capabilities into web applications.
+                            </li>
+                            <li>
+                                <b>Web Workers API:</b> Allows running scripts in background threads to perform heavy computations without blocking the main user interface thread.
+                            </li>
+                            <li>
+                                <b>Payment Request API:</b> Streamlines the checkout process by using the user's native payment interfaces.
+                            </li>
+                            <li>
+                                <b>Web Share API:</b> Enables web applications to use the device's native sharing capabilities for links, text, and files.
+                            </li>
+                    </ul>
+
+                    <h4>Resources for Developers</h4>
+
+                    <ul>
+                            <li>
+                                <b>MDN Web Docs:</b> The definitive documentation for all browser web APIs.
+                            </li>
+                            <li>
+                                <b><a href="https://web.dev/learn/">web.dev</a>:</b> Guides and updates on modern web capabilities and emerging APIs.
+                            </li>
+                    </ul>
+
+                </section>
+
+                <section id="npm" class="main__article-ad-section">
+
+                    <h3 class="main__article-ad-section-h3">Node Package Manager (NPM)</h3>
+                    <p><b>Node Package Manager</b> is the world's largest software registry and default package manager for the <b>Node.js</b> runtime environment.</p>
+
+                    <h4>Core Components</h4>
+
+                    <p>It consists of three distinct parts:</p>
+
+                    <ul class="npm__ul">
+                        <li>
+                            <b>The Website:</b> Used to discover packages, set up profiles, and manage <a href="https://docs.npmjs.com/">organizations</a>.
+                        </li>
+                        <li>
+                            <b>The Command Line Interface (CLI):</b> A tool that runs in your terminal to install, update, or uninstall packages.
+                        </li>
+                        <li>
+                            <b>The Registry:</b> A massive public databases of JavaScript software and meta-information.
+                        </li>
+                    </ul>
+
+                    <h4 class="main__article-ad-section-h4">Key Functionalities </h4>
+
+                    <ul>
+                        <li>
+                            <b>Dependency Management:</b> Automatically handles and organizes the libraries your project needs to function, storing them in a <code>node_modules</code> folder.
+                        </li>
+                        <li>
+                            <b>Package Configuration:</b> Uses a <a href="https://docs.npmjs.com/cli/v10/configuring-npm/install">package.json</a> file to track project metadata, scripts, and versioning.
+                        </li>
+                        <li>
+                            <b>Version Control:</b> Utilizes <a href="https://docs.npmjs.com/about-semantic-versioning">Semantic Versioning (SemVer)</a> to ensure you see compatible versions of third-party code.
+                        </li>
+                        <li>
+                            <b>Sript Execution:</b> Allows you to define custom npm Scripts(e.g., <code>npm start, npm test </code>) to automate common development tasks.
+                        </li>
+                    </ul>
+
+                    <h4 class="main__article-ad-section-h4">Common Commands</h4>
+
+                    <ol>
+                        <li>
+                            <code>npm init</code> : Initializes a new project and creates a <code>package.json</code> file .
+                        </li>
+                        <li>
+                            <code>npm install &lt;name&gt;</code> : Downloads a package and adds it to your project dependencies.
+                        </li>
+                        <li>
+                            <code>npm update</code> :Updates installed packages based on specified version ranges.
+                        </li>
+                        <li>
+                            <code>npx &lt;name&gt;</code> :Executes a package without permanently installing it on your machine.
+                        </li>
+                    </ol>
+
+                    <p><b>npm</b> is automatically installed when you download <a href="https://nodejs.org/en">Node.js</a>.</p>
+
+                </section>
+
+                <section id="js-frameworks" class="main__article-ad-section">
+
+                    <h3 class="main__article-ad-section-h3">JavaScript Front-End Frameworks</h3>
+
+                    <p>
+                        JavaScript Front-end Frameworks <b><i>provide pre-built structures and tools to efficiently develop dynamic and responsive web applications.</i></b>
+                    </p>
+
+                    <ul class="front-end__frameworks">
+                        <li>
+                            <a href="https://react.dev/">React</a>
+                        </li>
+                        <li>
+                            <b><a href="https://angular.dev/">Angular</a></b>
+                        </li>
+                        <li>
+                            <b><a href="https://vuejs.org/">Vue.js</a></b>
+                        </li>
+                        <li>
+                            <a href="https://svelte.dev/">Svelte</a>
+                        </li>
+                    </ul>
+
+                    <h4 class="main__article-ad-section-h4">Choosing the Right Framework</h4>
+
+                    <ul>
+                        <li>
+                            <b>For Job Market Competitiveness:</b> Focus on the "big three"(<b>React, Angular, Vue.js</b>), as they are the most in-demand by employers.
+                        </li>
+                        <li>
+                            <b>For Begginers: Vue.js</b> is often recommended due to its gentle learning curve and clear documentation, though <b>React</b> is also begginer-friendly due to its abundant resources.
+                        </li>
+                        <li>
+                            <b>For Performance:</b> Newer frameworks like <b>Svelte, Solid.js,</b> and <b>Qwik</b> often top performance benchmarks due to their compiler-based or "resumability" approaches.
+                        </li>
+                        <li>
+                            <b>For Full-Stack Needs:</b> Consider meta-frameworks built on top of the core frameworks, such as Next.js(for React) or Nuxt.js(for Vue.js), which offer features like server-side rendering (SSR) and file-based routing out of the box.
+                        </li>
+                    </ul>
+
+                    <p>By providing a robust foundation and standardized approach, JavaScript frameworks have become essential in modern web development.</p>
+
+                </section>
+            </article>
+
+            <p><a href="#">Back to Top</a> </p>
+            
+        </article>
+    </main>
+    <footer class="footer">
+        <p>&lt;&lt;<span> copyright &copy;</span> <time id="year"></time> <span>Brian Bitok</span>&gt;&gt;</p>
+    
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Brian Bitok">
+    <meta name="description" content="Back-end Web Development">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Back-End Website Programming</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="header__h1">Backend Web Development</h1>
+        <section>
+            <nav class="header__nav">
+                <ul class="header__ul">
+                    <li><a href="/">Home</a> </li>
+                    <li><a href="frontend.html">Front-end</a> </li>
+                    <li><a href="fullstack.html">Full-Stack</a> </li>
+                </ul>
+            </nav>
+            
+        </section>
+    </header>
+    <main class="main">
+        <article class="main__article">
+            <section class="main__article-section">
+                <h2>Backend Fundamentals</h2>
+                <h3>Phase Three: Months 8 - 12</h3>
+                <p>Transitioning from <strong>Frontend</strong> to <i>Backend</i> skills is crucial for becoming a proficient fullstack
+                    web developer.</p>
+               <ul>
+                    <li><a href="#node">Node.js</a></li>
+                    <li><a href="#server">HTTP Server</a></li>
+                    <li><a href="#restful-api">RESTful APIs</a></li>
+                    <li><a href="#communication">Frontend Backend communication</a></li>
+                    <li><a href="#frameworks">Backend Frameworks</a></li>
+                    <li><a href="#authentication">Routes Authentication</a></li>
+                    <li><a href="#database">Databases</a></li>
+                    <li><a href="#orms">ORMS</a></li>
+                    <li><a href="#deployment">Website Deployment</a></li>
+               </ul>
+            </section>
+            
+        </article>  
+        <article class="main__article">
+            <section id="node" class="main__article-section">
+                <h2>NodeJS</h2>
+                <p><strong>Node.js</strong> is an open source , cross-platform javascript runtime environment that allows developers to run javascript code outside of web browser.</p>
+                <h3>Key Features and Concepts</h3>
+                <dl>
+                    <dt><strong>Server-Side Development:</strong></dt>
+                    <dd>
+                        Node.js enables backend web development using Javascript , a language traditionally associated with the frontend (client-side).This allows developers to use a single language across the entire application stack, streamlining development.
+                    </dd>
+
+                    <dt><strong>Asynchronous &amp; Event-Driven Architecture:</strong></dt>
+                    <dd>
+                        Node.js operates on a single-thread event loop with non-blocking I/O calls. This design makes it highly efficient for handling many simultaneous connections, which is ideal for real-time applicationslike chat apps, online games and live data dashboards.
+                    </dd>
+
+                    <dt><strong>npm(Node Package Manager):</strong></dt>
+                    <dd>
+                        Every Node.js installation includes npm, the worlds's largest ecosystem of open-source packages and libraries. This package manager simplifies the installation, management, and sharing of third-party modules, significantly accelerating the development process.
+                    </dd>
+
+                    <dt><strong>Modularity:</strong></dt>
+                    <dd>Code can be organized into reusable modules, both built-in and custom, which helps manage complexity in large applications.</dd>
+
+                </dl>
+                <h3>Common Use Cases</h3>
+                <p>Developers use Node.js for a wide range of applications, including:</p>
+                <ul>
+                    <li>Web servers and REST APIs</li>
+                    <li>Real-time applications (chat, gaming, collaboration tools)</li>
+                    <li>Command-line tools</li>
+                    <li>Microservices architecture</li>
+                    <li>Internet of Things(IoT)</li>
+                </ul>
+                
+            </section>
+
+            <section id="server" class="main__article-section">
+                <h2>HTTP Server</h2>
+                <p>
+                    An HTTP Server is a software program or a computer (hardware and software combined) that processes client requests and sends responses over the World Wide Web using the Hypertext Transfer Protocol(HTTP). It is the foundational technology for data exchange on the web.
+                </p>
+
+                <h3>Key Concepts</h3>
+                <dl>
+                    <dt>
+                        <strong>Client -Server Model:</strong>
+                    </dt>
+                    <dd>
+                        HTTP operates within a client -server model. A client (usually a web browser) sends a request to the server, and the server returns a response.
+                    </dd>
+
+                    <dt><strong>Protocol:</strong></dt>
+                    <dd>
+                        Http defines a set of rules and structure for how clients and servers communicate, ensuring both parties can understand the messages exchanged .
+                    </dd>
+
+                    <dt><strong>Stateless:</strong></dt>
+                    <dd>
+                        Basic HTTP is a stateless protocol, meaning the server does not retain information about previous interactions with a client across separate requests. Sessions and user state (like login status or a shopping cart) are typically managed using HTTP cookies.
+                    </dd>
+
+                    <dt><strong>TCP/IP:</strong></dt>
+                    <dd>HTTP relies on the reliable Transmission Control Protocol (TCP) for the underlying network transport to ensure data packets are delivered in order and without loss (HTTP/3 uses QUIC over User Datagram Protocol (UDP))</dd>
+                </dl>
+                <aside>
+                    <h4>Requests and Responses:</h4>
+                    <ul>
+                        <li>
+                            <strong>Requests</strong> include an HTTP method (like GET, POST, PUT, DELETE), the resource's URL, headers and an optional body </li>
+                        <li>
+                            <strong>Responses</strong> contain a status code (<code>e.g., 200 OK, 404 Not Found</code>), headers, and the requested resource (e.g., HTML file, image, data).
+                        </li>
+                    </ul>
+                </aside>
+                <h3>Types of HTTP Servers</h3>
+                <p>
+                    <strong>Hard Web Server:</strong> The physical computer that stores website files and runs the server software
+                </p>
+                <p>
+                    <strong>Software HTTP Server:</strong> The program (e.g.,Apache HTTP Server, Nginx) that handles the core HTTP protocol logic.
+                </p>
+                <p>
+                    <strong>Static vs Dynamic:</strong>
+                    <ul>
+                        <li>
+                            A <strong>Static</strong> server sends files as-is (like a simple HTML page).
+                        </li>
+                        <li>
+                            A <strong>dynamic</strong> server uses additional software (like an application server and database) to update or generate content before sending it to the client (e.g., for e-commerce sites or APIs).
+                        </li>
+                    </ul>
+                </p>
+                
+            </section>
+
+            <section id="restful-api" class="main__article-section">
+                <h2>RESTFUL APIs</h2>
+                <p>
+                    A <strong>RESTFUL API</strong> (Representational State Transfer) is <i>an architectural style for designing networked applications. It uses a stateless, client-server communication model, typically over HTTP, to access and manipulate data organized as resources.</i>
+                </p>
+
+                <h3>Core Principles of REST</h3>
+                <p>To be considered &ldquo;RESTful,&rdquo; an API must adhere to these six guiding constraints:</p>
+
+                <ul>
+                    <li>
+                        <strong>Statelessness</strong>: Every request must contain all the information needed for the server to process it. The server does not store any client session data.
+                    </li>
+                    <li>
+                        <strong>Client-Server Separation</strong>: The user interface (client) and data storage (server) are independent, allowing them to evolve separately.
+                    </li>
+                    <li>
+                        <strong>Uniform Interface</strong>: A consistent way to interact with resources through unique URIs, standard HTTP methods, and self-descriptive messages.
+                    </li>
+                    <li>
+                        <strong>Cacheability</strong>: Responses must define whether they can be cached to improve performance and reduce server load.
+                    </li>
+                    <li>
+                        <strong>Layered System</strong>: The client cannot tell if it is connected directly to the server or an intermediary like a load balancer or proxy.
+                    </li>
+                    <li>
+                        <strong>Code on Demand (Optional)</strong>: Servers can temporarily extend client functionality by transfering executable code, such as JavaScript.
+                    </li>
+                </ul>
+
+                <table class="container__tb">
+                    <caption class="offscreen">RESTful APIs Summary</caption>
+                    <thead>
+                        <tr>
+                            <th class="container__head" scope="col">Action</th>
+                            <th class="container__head" scope="col">HTTP Method</th>
+                            <th class="container__head" scope="col">Example Endpoint</th>
+                            <th class="container__head" scope="col">Purpose</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th class="container__head">
+                                Create
+                            </th>
+                            <td class="container__data">
+                                <code>POST</code>
+                            </td>
+                            <td class="container__data">
+                                <code>/users</code>
+                            </td>
+                            <td class="container__data">
+                                Create a new user.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th class="container__head">
+                                Read
+                            </th>
+                            <td class="container__data">
+                                <code>GET</code>
+                            </td>
+                            <td class="container__data">
+                                <code>/users/123</code>
+                            </td>
+                            <td class="container__data">
+                                Retrieve details for user 123.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th class="container__head">
+                                Update
+                            </th>
+                            <td class="container__data">
+                                <code>PUT</code>
+                            </td>
+                            <td class="container__data">
+                                <code>/users/123</code>
+                            </td>
+                            <td class="container__data">
+                                Replace the entire user resource.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th class="container__head">
+                                Update
+                            </th>
+                            <td class="container__data">
+                                <code>PATCH</code>
+                            </td>
+                            <td class="container__data">
+                                <code>/users/123</code>
+                            </td>
+                            <td class="container__data">
+                                Partially update specific fields of user 123.
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th class="container__head">
+                                Delete
+                            </th>
+                            <td class="container__data">
+                                <code>DELETE</code>
+                            </td>
+                            <td class="container__data">
+                                <code>/users/123</code>
+                            </td>
+                            <td class="container__data">
+                                Remove user 123 from the system.
+                            </td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr >
+                            <td class="foot" colspan="4">
+                                The method above can also be regarded as CRUD (Create, Read, Update, Delete)
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <h3>Key Components</h3>
+
+                <ul>
+                    <li>
+                        <strong>Resources</strong>: The primary data objects (e.g., users, products, orders).
+                    </li>
+                    <li>
+                        <strong>Representations</strong>: Data is typically exchanged in JSON (the industry standard due to its lightweight nature) or XML formats.
+                    </li>
+                    <li>
+                        <strong>Status code</strong>: The server returns three-digit codes to communicate success (<code>e.g., 200 OK</code>) or failure (<code>e.g., 404 Not Found, 500 Server Error</code>)
+                    </li>
+                    <li>
+                        <strong>Authentication</strong>: Secured via methods like OAuth 2.0, API keys, or JSON web Tokens (JWT).
+                    </li>
+                </ul>
+            </section>
+
+            <section id="communication" class="main__article-section">
+
+                <h2>Communication Between Frontend and Backend</h2>
+
+                <p>Communication between the Frontend (user interface) and the backend (server, logic, and database) is <strong>primarily facilitated by Application Programming Interfaces (APIs) using the HTTP protocol.</strong></p>
+
+                <h3>How Communication Works (The Request-Response Cycle)</h3>
+
+                <ol>
+                    <li>
+                        <b>User Action</b>: A user interacts with the frontend (e.g., clicks a login button, submits a form).
+                    </li>
+                    <li>
+                        <b>Frontend Sends Request</b>: The frontend, using technologies like the native Fetch API or libraries such as Axios, sends an HTTP request to a specific API endpoint (URL) on the backend server.
+                    </li>
+                    <li>
+                        <b>Backend Processing</b>: The backend server receives the request, processes the necessary logic (e.g.,authenticates the user, queries the database), and prepares a response.
+                    </li>
+                    <li>
+                        <b>Backend Sends Response</b>: The backend sends an HTTP response back to the frontend, typically containing data in JSON format, an HTTP status code (<code>e.g., 200 OK, 404 Not Found, 500 Internal Server Error), and relevant headers</code>
+                    </li>
+                    <li>
+                        <b>Frontend Updates UI</b>: The frontend receives the response and dynamically updates the user interface without necessarily reloading the entire page, creating a seamless user experience.
+                    </li>
+                </ol>
+                 
+                <h3>Primary Communication Methods and Protocols</h3>
+                <ul>
+                    <li>
+                        <b>RESTful APIs:</b> The most common approach, using standard HTTP methods (GET, POST,PUT, DELETE) to perform operations on specific resources.
+                    </li>
+                    <li>
+                        <b>GraphQL:</b> A query language that allows the frontend to request exactly the data it needs in a single request, preventing over-fetching or under-fetching of data.
+                    </li>
+                    <li>
+                        <b>WebSockets</b>: Provides persistent, bi-directional (two-way) communication, suitable for real-time applications like chat apps or live notifications where the server needs to push updates to the client asynchronously.
+                    </li>
+                    <li>
+                        <b>Server-Sent Events (SSE):</b> Enables one-way real-time communication from the server to the client over single HTTP connection, ideal for things like live stock updates or news feeds.
+                    </li>
+                </ul>
+            </section>
+
+            <section id="frameworks" class="main__article-section">
+                <h2>Bakend Frameworks</h2>
+
+                <p>Backend frameworks provide pre-built structure and tools (like routing, database interaction, security) for building server-side applications, speeding up development by handling repetitive tasks, with popular options including:-</p>
+
+                <ul class="backend__frameworks-ul">
+                    <li><strong>Django</strong> (Python)</li>
+                    <li><strong>Express.js</strong> (Node.js)</li>
+                    <li><strong>Spring Boot</strong> (Java)</li>
+                    <li><strong>Laravel</strong> (PHP)</li>
+                    <li><strong>Ruby on Rails</strong> (Ruby)</li>
+                    <li><strong>ASP.NET Core</strong> (C#)</li>
+                </ul>
+
+                <h3>Key Benefits Of Using Frameworks</h3>
+
+                <ul>
+                    <li><strong>Accelerated Development</strong>: Pre-written code for common tasks.</li>
+                    <li><strong>Structure &amp; conventions</strong>: Enforce best practices.</li>
+                    <li><strong>Security</strong>: Built-in features to protect against common vulnerabilities.</li>
+                    <li><strong>Scalability</strong>: Designed to handle growing applications.</li>
+                    <li><strong>Database Interaction</strong>: Simplify database management (ORM)</li>
+                </ul>
+            </section>
+
+            <section id="authentication" class="main__article-section">
+
+                <h2>Authentication of Routes</h2>
+
+                <p>
+                    Route authentication <b>secures applications by verifying user identity before granting access to specific URLs.</b> In web development, this involves using middleware, route guards, or server-side checks to inspect tokens (like JWT) or session cookies, redirecting unauthorized users to login pages. Common methods include React Router <code>useEffect</code> , <a href="https://nextjs.org/docs/app/guides/authentication">Next.js</a> <code>useUser</code>, <a href="https://tanstack.com/router/latest">TanStack Router</a> <code>beforeLoad</code> , and <a href="https://expressjs.com/en/guide/using-middleware.html">Express middleware.</a>
+                </p>
+
+                <h3>Key Aspects of Route Authentication:</h3>
+
+                <ul>
+                    <Li>
+                        <b>Client-Side Protection (React/Vue/Angular):</b> Uses wrappers or components to check for an authentication token before rendering a page. If absent, the user is redirected (e.g., using <code>useNavigate</code> or {<code>Link: React Router https://wwe,youtube.com/watch?v=zeCqmgJixDY</code>} Navigate component).
+                    </Li>
+                    <Li>
+                        <b>Server-Side Protection (Express/Next.js/Laravel):</b> Implements middleware that checks for a valid session or token in the request header(e.g.,JWT) before allowing the request to proceed to the controller.
+                    </Li>
+                    <Li>
+                        <b>Token-Based Authentication:</b> After logging in, the client receives a token (e.g., JSON Web Token) stored in cookies or localStorage. This token is sent with subsequent requests to verify the user's identity.
+                    </Li>
+                    <Li>
+                        <b>Protected Route Definition:</b> Specific URLs (e.g., <code>/dashboard , /admin/*</code>) are grouped and wrapped in an authentication middleware or higher-order component that enforces the check.
+                    </Li>
+                </ul>
+
+                <h4>Examples of Route Authentication:</h4>
+
+                <ul>
+                    <li>
+                        <b>React Router:</b> Using a <code>useEffect</code> hook to redirect to alogin page if the user is not authenticated.
+                    </li>
+                    <li>
+                        <b>TanStack Router:</b> Utilizing the <code>beforeLoad</code> option to verify the user before loading the route.
+                    </li>
+                    <li>
+                        <b>Next.js:</b> Using <code>useUser</code> hook with <code>redirectTo</code> for client-side protection.
+                    </li>
+                    <li>
+                        <b>Express.js:</b> Creating a middleware function that verifies a JWT token.
+                    </li>
+                    <li>
+                        <b><a href="https://cloudcannon.com/documentation/articles/configure-authenticated-routes/">CloudCannon</a>:</b> Configuring authentication in a <code>auth-routes.txt</code> file for specific URLs.
+                    </li>
+                </ul>
+
+                <p><b>Note:</b> <i>In networking, route authentication also refers to verifying the source of routing updates(e.g., in BGP or OSPF) using password to prevent unauthorized routing information from being accepted</i>.</p>
+            </section>
+
+            <section id="database" class="main__article-section">
+                <h2>Databases</h2>
+
+                <p>A database is <b>an organized, electronic repository for storing, managing, and retrieving structured or unstructured data,</b> typically cotrolled by a Database Management System (DBMS.</p>
+
+                <p>
+                    They allow for efficient data manipulation, security, and analysis, ranging from simple lists to complex, high-volume data systems.Common types include relational (SQL) and non-relational(NoSQL) databases.
+                </p>
+
+                <h3>Key Aspects of Databases</h3>
+
+                <ul>
+                    <li>
+                        <b>Database Management Systems(DBMS):</b> Software that interacts with users, applications, and the database itself to capture and analyze data. Examples include MySQL, Oracle, PostgreSQL, and MongoDB.
+                    </li>
+                    <li>
+                        <b>Relational Databases (RDBMS):</b> Organize data into tables with rows and columns (e.g., financial records). They often use Structured Query Language(SQL).
+                    </li>
+                    <li>
+                        <b>Non-Relational Databases (NoSQL):</b> Store data in varied structures , such as documents, graphs, or key-value pairs, often used for unstructured data.
+                    </li>
+                    <li>
+                        <b>Types of Databases:</b> Beyond SQL/NoSQL, these include cloud databases, vector databases (for AI), and Graph databases.
+                    </li>
+                    <li>
+                        <b>key Functions:</b> Data security, backup, recovery, and simultaneous user access.
+                    </li>
+                    <li>
+                        <b>Use Cases:</b> Powering websites, eCommerce, financial systems, and storing user profiles.
+                    </li>
+                </ul>
+
+                <p>Databases are essential for handling large volumes of information that exceed the capabilities of simple spreadsheets.</p>
+
+                <section id="orms" class="orms">
+                    <h3>Object-Relational Mappers(ORMs)</h3>
+                    
+                    <p>
+                        <b>Object-relational mapping (ORM)</b> is a programming technique and software layer that allows developers to query
+                        and manipulate data from relational databases using object-oriented programming (OOP) languages, such as Python or
+                        Java, instead of writing raw SQL. ORMs act as an abstraction layer, bridging the gap between table-oriented
+                        databases and object-oriented code.
+                    </p>
+                    
+                    <h3>Key Aspects of ORMs:</h3>
+                    
+                    <ul>
+                        <li>
+                            <b>Purpose:</b> To reduce boilerplate code and speed up development by allowing developers to work with database
+                            data as application objects.
+                        </li>
+                        <li>
+                            <b>Functionality:</b> Automates the mapping between database table and object-oriented code, managing CRUD
+                            (Create, Read, Update, Delete) operations.
+                        </li>
+                        <li>
+                            <b>Benefits:</b> Improves code readability, maintainability, and enables database abstraction, making it easier
+                            to switch between different database systems.
+                        </li>
+                        <li>
+                            <b>Common Examples:</b> Hibernate (Java), <a href="https://www.sqlalchemy.org/">SQLAlchemy</a>, Django ORM,
+                            Peewee(Python), Entity Frameworks (.NET), and Dapper.
+                        </li>
+                    </ul>
+                    
+                    <p>
+                        While ORMs provide efficiency, they can sometimes be less performant than well-optimized raw SQL queries.
+                    </p>
+                </section>
+            </section>
+
+            <section id="deployment" class="main__article-section">
+
+                <h2>Website Deployment</h2>
+
+                <p>
+                    Website deployment is <b>the process of making your website's files and code accessible to the public on the internet</b>. It bridges the gap your local computer (development) and the live screens of your users (production).
+                </p>
+
+                <h3>Core Stages of Deployment</h3>
+
+                <p>A standard professional deployment  follows a structured flow to ensure reliability:</p>
+
+                <ol>
+                    <li>
+                        <b>Local Development:</b> Writing and testing code on your own machine.
+                    </li>
+                    <li>
+                        <b>Staging/Testing:</b> Deploying to a private &ldquo;mirror&rdquo; environment of the live site for final QA and bug catching.
+                    </li>
+                    <li>
+                        <b>Production (Live):</b> Releasing the stable code to the live server for end users.
+                    </li>
+                    <li>
+                        <b>Monitoring:</b> Tracking performance and errors in real-time post-launch.
+                    </li>
+                </ol>
+
+                <h3>Common Deployment Methods</h3>
+
+                <p>
+                    <b>Static/Frontend Platforms (Beginner-Friendly):</b> Best for HTML/CSS/JS or frameworks like React and Next.js.
+                    <ul>
+                        <li>
+                            <a href="https://docs.github.com/en/pages">GitHub Pages:</a> Free hosting directly from a GitHub repository.
+                        </li>
+                        <li>
+                            <a href="https://www.netlify.com/">Netlify</a>: Offers automatic &ldquo;push-to-deploy&rdquo; from Git with built-in form handling.
+                        </li>
+                        <li>
+                            <a href="https://vercel.com/">Vercel</a>: Specialized for modern frontend frameworks and serverless functions.
+                        </li>
+                    </ul>
+                </p>
+
+                <p>
+                    <b>Cloud &amp; PaaS (Intermediate)</b>: For full-stack apps with backends.
+                    <ul>
+                        <li>
+                            <a href="https://www.heroku.com/">Heroku</a>: A platform-as-a-service (PaaS) that handles server management for you.
+                        </li>
+                        <li>
+                            <a href="https://cloud.google.com/run">Google Cloud Run</a>: Deploys containerized applications with automatic scaling.
+                        </li>
+                    </ul>
+                </p>
+
+                <p>
+                    <b>Virtual Private Servers (Advanced):</b> For total control over the server environment.
+                    <ul>
+                        <li>
+                            <a href="https://www.digitalocean.com/">DigitalOcean:</a> Users manually set up &rdquo;Droplets&ldquo; (servers) using SSH.
+                        </li>
+                    </ul>
+                </p>
+
+                <h3>Best Practices for Success</h3>
+
+                <ul>
+                    <li>
+                        <b>Use Version Control:</b> Always use <a href="https://git-scm.com/">Git</a> to track changes and enable easy rollbacks if something breaks.
+                    </li>
+                    <li>
+                        <b>Automate with CI/CD:</b> Set up Continuous Integration/Deployment to automantically test and deploy your code whenever you push updates.
+                    </li>
+                    <li>
+                        <b>Secure with SSL:</b> Ensure your site uses HTTPS to encrypt data and build user trust.
+                    </li>
+                    <li>
+                        <b>Environment Variables:</b> Never hardcode sensitive data like API keys; use environment Variables provided by your hosting platform.
+                    </li>
+                </ul>
+
+            </section>
+
+        </article> 
+            <p><a href="#">Back to Top</a> </p>
+    </main>
+    <footer class="footer">
+        <p>&lt;&lt;<span> copyright &copy;</span> <time id="year"></time> <span>Brian Bitok</span>&gt;&gt;</p>
+    
+    </footer>
+</body>
+
+</html>
